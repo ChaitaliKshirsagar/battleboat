@@ -166,10 +166,12 @@ Stats.prototype.createUUID = function(len, radix) {
 // Game manager object
 // Constructor
 function Game(size) {
+	console.log("Game constructor started");
 	Game.size = size;
 	this.shotsTaken = 0;
 	this.createGrid();
 	this.init();
+	amplitude.track('Initialize Game');
 }
 Game.size = 10; // Default grid size is 10x10
 Game.gameOver = false;
